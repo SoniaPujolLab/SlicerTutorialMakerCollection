@@ -35,7 +35,7 @@
   "11_ArrowText_1": "Vänsterklicka på DICOM för att visa \nlistan över moduler i Slicer",
   "11_ArrowText_2": "Välj modul \nVolymer",
   "12_ArrowText_0": "Klicka på förinställningen ”CT-abdomen” \nför att automatiskt justera \nfönster- och nivåinställningarna för \nCT-datauppsättningen",
-  "13_TextBox_1": "Placera muspekaren \növer den röda bannern i \nRed Viewer för att visa snittmenyn.\n\n\nKlicka på länkikonen för att länka \nsnittkontrollerna mellan alla \nsnittvisare. \n\n\nKlicka på ögonikonen för att\nvisa de tre anatomiska \nsnitten i 3D-visaren",
+  "13_TextBox_1": "Placera muspekaren \növer den röda bannern i \nRed Viewer för att visa\nsnittmenyn.\n\n\nKlicka på länkikonen för att länka \nsnittkontrollerna mellan alla \nsnittvisare. \n\n\nKlicka på ögonikonen för att\nvisa de tre anatomiska \nsnitten i 3D-visaren",
   "14_TextBox_0": "De tre anatomiska snitten \nvisas i 3D-visaren.",
   "15_ArrowText_0": "Klicka på ikonen för Slicer-layoutmenyn \noch välj \nlayouten ”Conventional Widescreen”",
   "16_TextBox_0": "Slicer byter layout \ntill konventionell \nwidescreen-layout",
